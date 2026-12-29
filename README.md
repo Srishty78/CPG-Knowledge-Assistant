@@ -35,6 +35,11 @@ BACKEND_URL=http://localhost:8010 streamlit run ui/app.py --server.port 8502
 ```
 Open http://localhost:8502.
 
+## Architecture
+
+<img width="1672" height="941" alt="CPG Knowledge Assistant Architecture" src="https://github.com/user-attachments/assets/33a3ef0a-e624-418a-9e69-7c47a06e821c" />
+
+
 ## Configuration
 Defaults are already local/free; see `.env.example` if you want to override them:
 ```env
