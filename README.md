@@ -1,6 +1,6 @@
 # CPG Knowledge Assistant (Agentic RAG)
 
-A personal, local-first RAG assistant for **Consumer Packaged Goods (CPG)** documentation. Ask questions about demand planning, inventory, supply chain, cold chain, quality/food safety, packaging, trade promotions, SKU lifecycle, manufacturing/OEE, and retail execution — and get transparent retrieval with source chunks.
+A personal, local-first RAG assistant for **Consumer Packaged Goods (CPG)** documentation. Ask questions about demand planning, inventory, supply chain, cold chain, quality/food safety, packaging, trade promotions, SKU lifecycle, manufacturing/OEE, and retail execution - and get transparent retrieval with source chunks.
 
 Runs **free locally** without requiring paid LLM API access, using Ollama for inference and on-disk Qdrant for vector storage.
 
