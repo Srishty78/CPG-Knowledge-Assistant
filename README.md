@@ -43,10 +43,8 @@ Open http://localhost:8502.
 ## Configuration
 Defaults are already local/free; see `.env.example` if you want to override them:
 ```env
-OPENAI_API_KEY=ollama
-OPENAI_BASE_URL=http://localhost:11434/v1
 LLM_MODEL=llama3.2:3b
-OPENAI_EMBEDDING_MODEL=nomic-embed-text
+EMBEDDING_MODEL=nomic-embed-text
 RERANK_MODEL=llama3.2:3b
 
 QDRANT_PATH=qdrant_storage
