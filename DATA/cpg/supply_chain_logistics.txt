@@ -1,0 +1,19 @@
+Supply Chain, Logistics and Cold Chain Standards
+
+1. Network Design
+Finished goods flow from contract manufacturers and owned plants to three regional distribution centers (DCs), then to retailer DCs or directly to stores via DSD (direct store delivery). Primary freight is managed by 3PL carriers under annual rate contracts with service-level agreements; the transportation management system (TMS) selects carriers based on cost per case, on-time delivery, and carbon intensity.
+
+2. Service Level Definitions
+OTIF (On-Time In-Full) measures the percentage of purchase orders delivered within the agreed delivery window and with 100% of ordered cases received intact. Target OTIF is 96% with national retail accounts, and penalties apply below 95% under most vendor compliance agreements. Fill rate measures cases shipped divided by cases ordered; case fill target is 98.5%. Perfect order rate additionally requires accurate documentation, correct labels, and no damage claims.
+
+3. Lead Time and Capacity
+Domestic plant-to-DC transit is 2-4 days; ocean imports are 28-42 days port-to-DC plus 5-7 days customs and drayage. Capacity planning compares weekly forecasted volume against plant line capacity and warehouse throughput (cases per labor hour). Peak-season surge capacity is secured 16 weeks ahead through temporary labor, extended shifts, and pre-booked overflow storage.
+
+4. Cold Chain and Temperature Control
+Chilled and frozen SKUs (dairy, refrigerated snacks, frozen ready meals) require uninterrupted temperature control from production to retail receipt. Chilled products must remain at 0-4 C (32-39 F) and frozen at -18 C (0 F) or colder. Refrigerated trailers are equipped with continuous data loggers; any excursion above 6 C for more than 30 minutes quarantines the shipment for Quality Assurance disposition. Receiving teams verify pulp temperature before acceptance and record it in the warehouse management system (WMS).
+
+5. Traceability and Recall Readiness
+Every pallet carries a GS1-128 license plate with lot number, production date, and expiration date. Forward traceability (which customers received a lot) and backward traceability (which raw material lots entered a finished lot) must be retrievable within 4 hours. Mock recalls are run twice annually with a target of 100% lot reconciliation in under 2 hours.
+
+6. Cost Control
+Landed cost = ex-works unit cost + freight + duties + handling + shrink allowance. Logistics cost as a percentage of net sales target is 6.5%. Backhaul utilization, pallet pooling, and route optimization are reviewed monthly to reduce cost per case.
